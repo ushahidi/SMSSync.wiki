@@ -9,7 +9,7 @@ h1.Instructions
 * The SMSSync sends the following variables via the POST method: 
     * *from*
     * *message*
-    * *secrete*
+    * *secret*
 
 
 *Scan the QR below to install SMSSync on your Android powered phone*
