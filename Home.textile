@@ -15,16 +15,16 @@ h1.Instructions
    * *Succeeded* 
 <pre><code>{
       payload: {
-          success: "false"
+          success: "true"
       }
 }</code></pre>
   
    * *Failed*
-        {
-            - payload: {
-                success: "false"
-            }
-        }
+<pre><code>{
+      payload: {
+          success: "false"
+      }
+}</code></pre>
 
 *Scan the QR below to install SMSSync on your Android powered phone*
 [[http://qrcode.kaywa.com/img.php?s=6&#038;d=http%3A%2F%2Fmarket.android.com%2Fdetails%3Fid%3Dorg.addhen.smssync/whaever.png]]
